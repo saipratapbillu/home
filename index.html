@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="version" content="1.0.1">
-<title>DataCraft by Pratap Billu – Microsoft Certified BI & Data Engineering</title>
+<title>DataUnify by Pratap Billu – Microsoft Certified BI & Data Engineering</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -73,6 +73,11 @@
   .stat-num { font-family:'Syne',sans-serif; font-size:2.4rem; font-weight:800; letter-spacing:-.04em; line-height:1; }
   .stat-num em { color:var(--accent); font-style:normal; }
   .stat-label { font-size:.62rem; color:var(--muted); letter-spacing:.1em; text-transform:uppercase; margin-top:5px; }
+  .hero-scroll { display:flex; align-items:center; gap:16px; margin-top:36px; opacity:.65; color:var(--muted); font-size:.85rem; line-height:1.7; max-width:580px; }
+  .scroll-copy { flex:1; }
+  .scroll-indicator { width:34px; height:34px; border:1px solid rgba(37,99,235,.2); border-radius:50px; display:flex; align-items:center; justify-content:center; position:relative; }
+  .scroll-indicator::after { content:''; width:8px; height:8px; background:var(--accent); border-radius:50%; animation:scrollPulse 1.4s ease infinite; }
+  @keyframes scrollPulse { 0%,100% { transform: translateY(0); opacity:1; } 50% { transform: translateY(8px); opacity:.35; } }
 
   /* HERO RIGHT */
   .hero-right { background:var(--ink); position:relative; overflow:hidden; }
@@ -330,7 +335,7 @@
 <nav id="nav">
   <a href="#" class="nav-logo">
     <div class="logo-mark">DC</div>
-    <div>DataCraft <span class="logo-sub">by Pratap Billu</span></div>
+    <div>DataUnify <span class="logo-sub">by Pratap Billu</span></div>
   </a>
   <ul class="nav-links">
     <li><a href="#services">Services</a></li>
@@ -363,6 +368,10 @@
       <div class="stat"><div class="stat-num">7<em>+</em></div><div class="stat-label">Years Experience</div></div>
       <div class="stat"><div class="stat-num">7<em>+</em></div><div class="stat-label">Major Clients</div></div>
       <div class="stat"><div class="stat-num">2<em>×</em></div><div class="stat-label">MS Certified</div></div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-copy">This is the digital version of my resume, providing an overview of my experience, skills, and key projects.</div>
+      <div class="scroll-indicator" aria-hidden="true"></div>
     </div>
   </div>
   <div class="hero-right">
@@ -712,14 +721,14 @@
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-logo"><em>DataCraft</em> by Pratap Billu</div>
+  <div class="footer-logo"><em>DataUnify</em> by Pratap Billu</div>
   <div class="footer-links">
     <a href="#services">Services</a>
     <a href="#tech">Stack</a>
     <a href="#experience">Experience</a>
     <a href="#contact">Contact</a>
   </div>
-  <div class="footer-right">© 2026 DataCraft v1.0.1 · All rights reserved</div>
+  <div class="footer-right">© 2026 DataUnify v1.0.1 · All rights reserved</div>
 </footer>
 
 <!-- EXPERIENCE MODAL -->
@@ -977,10 +986,10 @@
 </div>
 <button class="chat-launcher" id="chatLauncher" type="button" aria-label="Open chat assistant">💬</button>
 
-<div class="chat-panel" id="chatPanel" role="dialog" aria-label="DataCraft Chat Assistant">
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="DataUnify Chat Assistant">
   <div class="chat-head">
     <div>
-      <h3>DataCraft Assistant</h3>
+      <h3>DataUnify Assistant</h3>
       <div class="chat-head-meta">🟢 Online · Replies instantly</div>
     </div>
     <button class="chat-close" id="chatClose" type="button" aria-label="Close chat">✕</button>
@@ -999,7 +1008,7 @@
   </div>
   <div class="chat-input-area">
     <div class="chat-input-row">
-      <input id="chatInput" class="chat-input" type="text" placeholder="Ask anything about DataCraft…" aria-label="Chat message" />
+      <input id="chatInput" class="chat-input" type="text" placeholder="Ask anything about DataUnify…" aria-label="Chat message" />
       <button id="chatSend" class="chat-send-btn" type="button" aria-label="Send message">➤</button>
     </div>
     <button id="chatWA" class="chat-wa-btn" type="button">💬 Chat directly on WhatsApp</button>
@@ -1086,7 +1095,7 @@
   (function initGreeting() {
     const { emoji, label } = getTimeGreeting();
     document.getElementById('greetingBubble').textContent =
-      `${emoji} ${label}! I'm the DataCraft assistant.\n\nAsk me about Pratap's services, tech stack, experience, certifications, or how to get in touch. 👋`;
+      `${emoji} ${label}! I'm the DataUnify assistant.\n\nAsk me about Pratap's services, tech stack, experience, certifications, or how to get in touch. 👋`;
   })();
 
   /* Auto-open chat after a short delay so visitors notice it */
